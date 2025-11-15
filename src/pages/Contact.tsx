@@ -1,7 +1,6 @@
 import { Helmet } from "react-helmet";
 import { useState } from "react";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Layout from "@/components/Layout";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -57,9 +56,7 @@ const Contact = () => {
         />
       </Helmet>
 
-      <div className="flex min-h-screen flex-col">
-        <Header />
-        <main className="flex-1">
+      <Layout>
           {/* Hero Section */}
           <section className="bg-gradient-to-br from-primary/5 to-accent/5 py-12">
             <div className="container mx-auto px-4">
@@ -241,10 +238,8 @@ const Contact = () => {
                 </div>
               </div>
             </div>
-          </section>
-        </main>
-        <Footer />
-      </div>
+        </section>
+      </Layout>
     </>
   );
 };

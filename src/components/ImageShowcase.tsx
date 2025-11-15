@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import {
   Carousel,
@@ -9,7 +9,6 @@ import {
   CarouselPrevious,
   type CarouselApi,
 } from "@/components/ui/carousel";
-import Autoplay from "embla-carousel-autoplay";
 import heroAttorney from "@/assets/hero-attorney.jpg";
 import immigrationHero from "@/assets/immigration-hero.jpg";
 import disabilityInjury from "@/assets/disability-injury.jpg";
@@ -37,6 +36,17 @@ const showcaseItems = [
 
 const ImageShowcase = () => {
   const { ref, isVisible } = useScrollAnimation();
+  const [api, setApi] = useState<CarouselApi>();
+
+  useEffect(() => {
+    if (!api) return;
+
+    const interval = setInterval(() => {
+      api.scrollNext();
+    }, 4000);
+
+    return () => clearInterval(interval);
+  }, [api]);
 
   return (
     <section className="py-16 md:py-20 bg-background">
@@ -50,16 +60,11 @@ const ImageShowcase = () => {
           }`}
         >
           <Carousel
+            setApi={setApi}
             opts={{
               align: "start",
               loop: true,
             }}
-            plugins={[
-              Autoplay({
-                delay: 4000,
-                stopOnInteraction: true,
-              }),
-            ]}
             className="w-full"
           >
             <CarouselContent className="-ml-2 md:-ml-4">

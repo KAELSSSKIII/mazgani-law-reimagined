@@ -5,7 +5,7 @@ import ImageShowcase from "@/components/ImageShowcase";
 import PracticeAreas from "@/components/PracticeAreas";
 import ContactCTA from "@/components/ContactCTA";
 import { Card, CardContent } from "@/components/ui/card";
-import { Quote } from "lucide-react";
+import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
@@ -62,7 +62,14 @@ const Index = () => {
               {testimonials.map((testimonial, index) => (
                 <Card key={index} className="border-0 shadow-md">
                   <CardContent className="p-6">
-                    <Quote className="mb-4 h-8 w-8 text-accent" />
+                    <div className="flex items-center justify-between mb-4">
+                      <Quote className="h-8 w-8 text-accent" />
+                      <div className="flex gap-1">
+                        {[...Array(5)].map((_, i) => (
+                          <Star key={i} className="h-5 w-5 fill-accent text-accent" />
+                        ))}
+                      </div>
+                    </div>
                     <p className="mb-4 text-muted-foreground leading-relaxed">
                       "{testimonial.text}"
                     </p>

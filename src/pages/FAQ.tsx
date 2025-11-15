@@ -13,99 +13,52 @@ const faqData = [
     category: "Immigration Law",
     questions: [
       {
-        q: "How long does the immigration process take?",
-        a: "The timeline varies greatly depending on the type of application. Family-based green cards can take anywhere from several months to several years. Employment-based cases may be faster. Asylum cases depend on court backlogs. We can provide a more accurate timeline once we review your specific situation.",
+        q: "Am I eligible for an employment authorization document under the Consideration of Deferred Action for Childhood Arrivals program?",
+        a: "If you entered the country illegally before the age of 16, you may be eligible to defer deportation by obtaining your employment authorization document (EAD). An EAD allows you to work in the United States and pursue legal residency. There are certain requirements for eligibility under the Deferred Action for Childhood Arrivals (DACA) program, which was enacted in 2012. Call the Law Office of Nazanin Mazgani to learn more about DACA and whether or not you are eligible to obtain legal status under this program.",
       },
       {
-        q: "Can I work while my immigration case is pending?",
-        a: "It depends on your current status and the type of application. Some applicants may apply for an Employment Authorization Document (EAD) while their case is pending. We can help you determine your eligibility and apply for work authorization if available.",
+        q: "How long will my green card remain valid?",
+        a: "Permanent residency, obtained through a green card, allows a foreign national to live in work in the United States on a potentially indefinite basis. When a green card is first issued it is often a temporary green card and is valid for two years. After the first two years, providing you have not been convicted of any criminal activity and have maintained your eligibility status, you can apply for a permanent residence visa which is valid for ten years.",
       },
       {
-        q: "What happens if my visa application is denied?",
-        a: "If your application is denied, you may have options for appeal or reapplication depending on the type of case and reason for denial. We'll review the denial notice, explain your options, and help you determine the best course of action.",
+        q: "I am a United States citizen and I am engaged to marry a foreign national. How do we obtain a green card?",
+        a: "Your fiancé / fiancée must petition for an immigrant visa, and then after the marriage has taken place, your spouse must petition to adjust his or her status to permanent resident. In order to establish the validity of the marriage, an immigration officer from United States Citizenship and Immigration Services will interview and investigate you and your spouse-to-be. It is strongly recommended that you have an immigration attorney to help you protect your family's future in the United States.",
       },
       {
-        q: "Do I need a lawyer for my immigration case?",
-        a: "While it's possible to file immigration applications without a lawyer, having experienced legal representation significantly increases your chances of success. Immigration law is complex and constantly changing. An attorney can help you avoid costly mistakes, gather proper documentation, and navigate the process efficiently.",
+        q: "I am in the United States on a temporary visit and wish to obtain a permanent visa, what can I do?",
+        a: "Changing immigration status while in the United States, can be difficult, and there is no guarantee it can be done. If it is possible, and what you will be required to do, vary from person to person. That is why this kind of question can only be answered after consulting with an experienced immigration attorney. Our attorneys will take the time to review your status and case, analyze the situation at hand, and help you map out the course of action best geared to accomplish your immigration objectives.",
       },
       {
-        q: "What is the difference between a green card and citizenship?",
-        a: "A green card (permanent residency) allows you to live and work in the U.S. permanently, but you remain a citizen of your home country. U.S. citizenship (obtained through naturalization) provides additional benefits including the right to vote, hold certain government jobs, and travel with a U.S. passport. Green card holders can apply for citizenship after meeting residency requirements.",
-      },
-    ],
-  },
-  {
-    category: "Social Security Disability",
-    questions: [
-      {
-        q: "What is the difference between SSDI and SSI?",
-        a: "SSDI (Social Security Disability Insurance) is for individuals who have worked and paid Social Security taxes. The benefit amount is based on your work history. SSI (Supplemental Security Income) is a needs-based program for disabled individuals with limited income and resources, regardless of work history.",
+        q: "I have a temporary visa but I want to obtain permanent residency. What is involved in this process?",
+        a: "Many students and professionals come to study and work in the United States on a temporary basis and then decide to pursue a long-term stay. This is known as change of status, and it can be a very complicated procedure. Each individual's situation is different, and there is no 'one size fits all' answer. The important thing is to talk to an experienced immigration attorney about your unique situation and work through a reasonable course of action together.",
       },
       {
-        q: "How long does it take to get approved for disability benefits?",
-        a: "Initial applications typically take 3-6 months. If denied and you appeal, the process can take longer - often 12-24 months to get a hearing before an Administrative Law Judge. Having an experienced attorney can help streamline the process and improve your chances of approval.",
+        q: "I have received a deportation order, is there anything I can do to avoid being deported?",
+        a: "If you receive a deportation order or notification, the first thing you must do is contact a knowledgeable immigration attorney at our firm, who will work with you closely to build your deportation defense. You need an attorney who understands and is skilled in all aspects of immigration law. Our attorneys are committed to providing you with the honest, aggressive representation you need.",
       },
       {
-        q: "What happens if my disability claim is denied?",
-        a: "If your initial claim is denied, you have the right to appeal. The appeals process includes several levels: reconsideration, hearing before an Administrative Law Judge, Appeals Council review, and federal court review. Many claims that are initially denied are eventually approved on appeal, especially with proper legal representation.",
+        q: "My visa has expired, what can I do?",
+        a: "If your visa has expired, the first thing you need to do is contact an immigration attorney from our firm. We will sit down with you, review your current status and situation, and then help you determine the best course of action to pursue. Time is of the essence when it comes to expired visas, so we advise you do no delay.",
       },
       {
-        q: "Can I work while receiving disability benefits?",
-        a: "You may engage in limited work while receiving SSDI, as long as your earnings don't exceed the Substantial Gainful Activity (SGA) limit set by Social Security. For SSI, your earnings will affect your benefit amount. We can explain the work incentive programs that allow you to test your ability to work without immediately losing benefits.",
+        q: "Once I obtain a green card, what do I need in order to obtain citizenship through naturalization?",
+        a: "Once an individual has been granted a green card, and if they wish to obtain U.S. citizenship through the naturalization process, there are certain requirements which must be met. You must have been physical present in the U.S., as a green card holder, for at least 50% of the time. You must not be away from the U.S. for any more than one year, and ideally less than six months prior to your citizenship application. You must not have committed a serious crime of moral turpitude. You must be able to write and speak English and more. Consult with one of our attorneys in order to get a complete list of the qualifications and requirements.",
       },
       {
-        q: "Do I need to pay you upfront for disability representation?",
-        a: "No. We handle disability cases on a contingency fee basis. You don't pay attorney fees unless we win your case. If we're successful, the fee is capped by federal law at 25% of your past-due benefits, up to a maximum amount set by Social Security.",
-      },
-    ],
-  },
-  {
-    category: "Personal Injury",
-    questions: [
-      {
-        q: "How much is my personal injury case worth?",
-        a: "The value depends on many factors including the severity of your injuries, medical expenses, lost wages, pain and suffering, and the circumstances of the accident. We'll evaluate your case during a free consultation and provide an honest assessment of its potential value.",
+        q: "What does it mean if I received a notice to appear before an immigration court?",
+        a: "If you received a notice to appear, this means that you are in removal proceedings. You may, however, be eligible for relief from removal. Call the Los Angeles immigration lawyer at the Mazgani Law Office to talk about your situation and whether or not you qualify for cancellation of removal, asylum, naturalization, withholding of removal, or another type of relief. If you have a criminal record, then this process could be complicated.",
       },
       {
-        q: "How long do I have to file a personal injury claim?",
-        a: "In California, the statute of limitations for most personal injury cases is two years from the date of injury. However, there are exceptions and special rules for certain cases. It's important to consult with an attorney as soon as possible to protect your rights.",
+        q: "What type of visa should I get if I want to become a permanent U.S. resident?",
+        a: "Depending on your current immigration status or situation, there are a number of visas available to foreign nationals wishing to permanently immigrate to the United States. There is a fiancée visa (if you are a foreign national engaged to a U.S. citizen), family visas (if you have or are the relative of a U.S. citizen and wish to immigrate to the U.S.), a work visa (if you have unique skills or requirements which make you a hot commodity in a particular field or industry), and more.",
       },
       {
-        q: "What if I was partially at fault for the accident?",
-        a: "California follows a pure comparative negligence rule. This means you can still recover damages even if you were partially at fault, but your compensation will be reduced by your percentage of fault. For example, if you were 20% at fault, you can recover 80% of your damages.",
+        q: "What types of visas are available if I want to come to the U.S. for a visit or temporary stay?",
+        a: "If you wish to visit the United States temporarily or be granted entry for a very specific period of time, you will need a non-immigrant visa. Some of the most common types of non-immigrant visas are a student visa (should you be looking to further your education and skills), business investor visas (if you are planning on coming to the U.S. to invest in a business), or a travel visa (if you wish to do some traveling in the U.S.).",
       },
       {
-        q: "Should I accept the insurance company's settlement offer?",
-        a: "We strongly recommend consulting with an attorney before accepting any settlement offer. Insurance companies often make lowball initial offers hoping you'll accept quickly. An attorney can evaluate whether the offer is fair based on the full extent of your damages and negotiate for better compensation.",
-      },
-      {
-        q: "What if I can't afford a personal injury attorney?",
-        a: "Our personal injury cases are handled on a contingency fee basis. You don't pay any upfront fees or costs. We only get paid if we successfully recover compensation for you. Your initial consultation is completely free.",
-      },
-    ],
-  },
-  {
-    category: "General Questions",
-    questions: [
-      {
-        q: "How much do you charge for legal services?",
-        a: "Our fee structure varies by practice area. Immigration cases are typically billed on a flat-fee basis depending on the type of service. Personal injury and Social Security disability cases are handled on contingency (no upfront fees). We offer a free initial consultation to discuss your case and explain fees in detail.",
-      },
-      {
-        q: "Do you offer free consultations?",
-        a: "Yes, we offer free initial consultations for all practice areas. This gives us a chance to understand your situation and allows you to ask questions about our services and approach without any financial commitment.",
-      },
-      {
-        q: "What should I bring to my consultation?",
-        a: "Bring any documents related to your case: immigration papers, medical records, accident reports, insurance correspondence, denial notices, etc. A list of questions you want to ask is also helpful. Don't worry if you don't have all documents - we can discuss what's needed during the consultation.",
-      },
-      {
-        q: "How long will my case take?",
-        a: "The timeline varies significantly based on the type of case, its complexity, and various external factors. During your consultation, we can provide a more specific estimate based on your particular situation.",
-      },
-      {
-        q: "Will I work directly with the attorney?",
-        a: "Yes. Attorney Nazanin Mazgani personally handles all cases and maintains direct communication with clients. While our team may assist with certain tasks, you'll have regular contact with your attorney throughout your case.",
+        q: "Which family members can I sponsor for immigration?",
+        a: "Family-based immigration is a common means of obtaining lawful permanent residency and citizenship in the United States. In most cases, a citizen of the United States may sponsor his or her mother, father, husband, wife, brother, sister, fiancé / fiancée, and / or child for a green card. If you are not a citizen but you are a lawful permanent resident – meaning you have a green card – you may sponsor your husband, wife, and / or unmarried child in most cases.",
       },
     ],
   },
@@ -130,7 +83,7 @@ const FAQ = () => {
                 Frequently Asked Questions
               </h1>
               <p className="text-xl text-muted-foreground">
-                Common Questions About Our Legal Services
+                For those who are unfamiliar with immigration law, immigration can be a complex and highly confusing subject. In order to assist you, we have compiled some of the most frequently asked questions our firm has received. If you have additional questions about immigration or need to apply for a visa, contact Law Offices of Nazanin Mazgani today.
               </p>
             </div>
           </section>

@@ -6,6 +6,7 @@ import PracticeAreas from "@/components/PracticeAreas";
 import ContactCTA from "@/components/ContactCTA";
 import { Card, CardContent } from "@/components/ui/card";
 import { Quote, Star } from "lucide-react";
+import nazaninProfile from "@/assets/nazanin-profile.jpg";
 
 const testimonials = [
   {
@@ -87,22 +88,39 @@ const Index = () => {
         {/* About Attorney Preview */}
         <section className="py-16 md:py-24">
           <div className="container mx-auto px-4">
-            <div className="mx-auto max-w-4xl text-center">
-              <h2 className="mb-6 text-3xl font-bold text-primary md:text-4xl">
-                Meet Your Attorney
-              </h2>
-              <p className="mb-6 text-lg text-muted-foreground leading-relaxed">
-                Nazanin Mazgani is a dedicated attorney with extensive experience in immigration law, Social Security disability, and personal injury cases. With a commitment to personalized service and proven results, she provides compassionate representation to individuals and families throughout Los Angeles.
-              </p>
-              <p className="mb-8 text-muted-foreground">
-                Whether you're seeking to reunite with family through immigration, need help with a disability claim, or have been injured in an accident, Nazanin Mazgani and her team are here to guide you through every step of the legal process.
-              </p>
-              <a
-                href="/attorney"
-                className="text-accent hover:underline font-semibold"
-              >
-                Read Full Biography →
-              </a>
+            <h2 className="mb-12 text-center text-3xl font-bold text-primary md:text-4xl">
+              Meet Your Attorney
+            </h2>
+            <div className="mx-auto max-w-6xl">
+              <div className="grid gap-8 md:grid-cols-2 md:gap-12 items-center">
+                {/* Profile Image with Glow */}
+                <div className="flex justify-center md:justify-end">
+                  <div className="relative group">
+                    <div className="absolute inset-0 bg-gradient-to-r from-accent to-primary rounded-full blur-2xl opacity-50 group-hover:opacity-75 transition-opacity duration-500 animate-pulse"></div>
+                    <img
+                      src={nazaninProfile}
+                      alt="Attorney Nazanin Mazgani"
+                      className="relative rounded-full w-64 h-64 md:w-80 md:h-80 object-cover shadow-2xl ring-4 ring-accent/20 transition-transform duration-300 group-hover:scale-105"
+                    />
+                  </div>
+                </div>
+
+                {/* Text Content */}
+                <div className="text-center md:text-left">
+                  <p className="mb-6 text-lg text-muted-foreground leading-relaxed">
+                    Nazanin Mazgani is a dedicated attorney with extensive experience in immigration law, Social Security disability, and personal injury cases. With a commitment to personalized service and proven results, she provides compassionate representation to individuals and families throughout Los Angeles.
+                  </p>
+                  <p className="mb-8 text-muted-foreground">
+                    Whether you're seeking to reunite with family through immigration, need help with a disability claim, or have been injured in an accident, Nazanin Mazgani and her team are here to guide you through every step of the legal process.
+                  </p>
+                  <a
+                    href="/attorney"
+                    className="text-accent hover:underline font-semibold inline-flex items-center gap-2 transition-all"
+                  >
+                    Read Full Biography →
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </section>

@@ -5,7 +5,7 @@ import ImageShowcase from "@/components/ImageShowcase";
 import PracticeAreas from "@/components/PracticeAreas";
 import ContactCTA from "@/components/ContactCTA";
 import { Card, CardContent } from "@/components/ui/card";
-import { Quote, Star } from "lucide-react";
+import { Quote, Star, BadgeDollarSign, Wallet, CalendarCheck } from "lucide-react";
 import nazaninProfile from "@/assets/nazanin-profile.jpg";
 
 const testimonials = [
@@ -67,17 +67,17 @@ const Index = () => {
                   <p className="mb-4 font-semibold text-foreground">
                     Since we specialize in immigration-related cases, we can offer:
                   </p>
-                  <ul className="space-y-2 ml-6">
-                    <li className="flex items-start">
-                      <span className="mr-2 text-accent font-bold">•</span>
+                  <ul className="space-y-3 ml-2">
+                    <li className="flex items-center gap-3">
+                      <BadgeDollarSign className="h-6 w-6 text-accent flex-shrink-0" />
                       <span>Low-Cost Initial Consultations</span>
                     </li>
-                    <li className="flex items-start">
-                      <span className="mr-2 text-accent font-bold">•</span>
+                    <li className="flex items-center gap-3">
+                      <Wallet className="h-6 w-6 text-accent flex-shrink-0" />
                       <span>Very Affordable Fees</span>
                     </li>
-                    <li className="flex items-start">
-                      <span className="mr-2 text-accent font-bold">•</span>
+                    <li className="flex items-center gap-3">
+                      <CalendarCheck className="h-6 w-6 text-accent flex-shrink-0" />
                       <span>Payment Plans For Most Cases</span>
                     </li>
                   </ul>

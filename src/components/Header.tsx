@@ -19,88 +19,94 @@ const Header = () => {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+    <header className="sticky top-0 z-50 w-full border-b border-border bg-background shadow-sm">
       <div className="container mx-auto px-4">
-        <div className="flex h-20 items-center justify-between">
-          {/* Logo */}
-          <Link to="/" className="flex items-center">
+        <div className="flex h-20 items-center justify-between gap-8">
+          {/* Logo - Left */}
+          <Link to="/" className="flex-shrink-0">
             <img 
               src={logo} 
               alt="Law Offices of Nazanin Mazgani" 
-              className="h-14 w-auto md:h-16"
+              className="h-12 w-auto md:h-14 transition-all"
             />
           </Link>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden items-center space-x-6 lg:flex">
+          {/* Desktop Navigation - Center */}
+          <nav className="hidden lg:flex items-center justify-center flex-1 gap-6 xl:gap-8">
             {navItems.map((item) => (
               <Link
                 key={item.path}
                 to={item.path}
-                className="text-sm font-medium text-foreground transition-colors hover:text-accent"
+                className="text-sm font-medium text-foreground hover:text-primary transition-colors duration-200"
               >
                 {item.label}
               </Link>
             ))}
           </nav>
 
-          {/* Phone & CTA */}
-          <div className="hidden items-center space-x-4 lg:flex">
+          {/* Desktop Phone & CTA - Right */}
+          <div className="hidden lg:flex items-center gap-4 flex-shrink-0">
             <a
-              href="tel:3108920820"
-              className="flex items-center space-x-2 text-sm font-semibold text-primary hover:text-accent"
+              href="tel:+13108920820"
+              className="flex items-center gap-2 text-sm font-semibold text-foreground hover:text-primary transition-colors"
             >
               <Phone className="h-4 w-4" />
               <span>(310) 892-0820</span>
             </a>
-            <Button asChild variant="default" className="bg-accent text-accent-foreground hover:bg-accent/90">
+            <Button 
+              asChild 
+              className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-md px-4 py-2 text-sm font-medium transition-colors duration-200"
+            >
               <Link to="/contact">Schedule Consultation</Link>
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
-          <button
-            className="lg:hidden"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Toggle menu"
-          >
-            {mobileMenuOpen ? (
-              <X className="h-6 w-6 text-foreground" />
-            ) : (
-              <Menu className="h-6 w-6 text-foreground" />
-            )}
-          </button>
+          <div className="flex items-center gap-3 lg:hidden">
+            <a
+              href="tel:+13108920820"
+              className="flex items-center text-primary"
+              aria-label="Call us"
+            >
+              <Phone className="h-5 w-5" />
+            </a>
+            <button
+              className="flex items-center justify-center"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-label="Toggle menu"
+            >
+              {mobileMenuOpen ? (
+                <X className="h-6 w-6 text-foreground" />
+              ) : (
+                <Menu className="h-6 w-6 text-foreground" />
+              )}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <nav className="border-t border-border py-4 lg:hidden">
-            <div className="flex flex-col space-y-3">
+          <nav className="border-t border-border py-4 lg:hidden animate-fade-in">
+            <div className="flex flex-col space-y-1">
               {navItems.map((item) => (
                 <Link
                   key={item.path}
                   to={item.path}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="px-4 py-2 text-sm font-medium text-foreground hover:bg-muted"
+                  className="px-4 py-3 text-sm font-medium text-foreground hover:bg-muted rounded-md transition-colors"
                 >
                   {item.label}
                 </Link>
               ))}
-              <div className="border-t border-border pt-3">
-                <a
-                  href="tel:3108920820"
-                  className="flex items-center justify-center space-x-2 px-4 py-2 text-sm font-semibold text-accent"
+              <div className="px-4 pt-4 mt-2 border-t border-border">
+                <Button 
+                  asChild 
+                  className="w-full bg-accent text-accent-foreground hover:bg-accent/90 rounded-md py-3 text-sm font-medium"
                 >
-                  <Phone className="h-4 w-4" />
-                  <span>(310) 892-0820</span>
-                </a>
-                <div className="px-4 pt-2">
-                  <Button asChild variant="default" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
-                    <Link to="/contact" onClick={() => setMobileMenuOpen(false)}>
-                      Schedule Consultation
-                    </Link>
-                  </Button>
-                </div>
+                  <Link to="/contact" onClick={() => setMobileMenuOpen(false)}>
+                    Schedule Consultation
+                  </Link>
+                </Button>
               </div>
             </div>
           </nav>

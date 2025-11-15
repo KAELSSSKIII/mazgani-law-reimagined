@@ -9,19 +9,24 @@ import { Quote } from "lucide-react";
 
 const testimonials = [
   {
-    text: "Nazanin Mazgani helped me navigate the complex immigration process with professionalism and care. I'm now a proud U.S. citizen thanks to her expertise.",
-    author: "Maria L.",
-    case: "Citizenship Application",
+    text: "Thank you so much for all your help on my deferred action application. You came through with everything you said you would, and you were wonderful throughout the whole process.",
+    author: "Mike H.",
+    case: "Deferred Action - Tarzana, CA",
   },
   {
-    text: "After my car accident, I was overwhelmed. Nazanin and her team fought for me and secured the compensation I deserved.",
-    author: "James T.",
-    case: "Personal Injury",
+    text: "We cannot find the words to express the happiness and excitement that we felt when our waiver package was approved. We are extremely grateful and blessed that we came across your firm. It was a pleasure working with you and your staff. Our stress has gone and now we are enjoying life to its fullest once more.",
+    author: "Linda J.",
+    case: "Waiver Package - Los Angeles, CA",
   },
   {
-    text: "I had been denied Social Security Disability twice. Nazanin took my case to appeal and won. I can't thank her enough.",
-    author: "Robert K.",
-    case: "Social Security Disability",
+    text: "I would like to express my sincerest thank you to you and your staff for all the time and patience you spent on my wife's case. While it was a long journey and a complicated case, you worked tirelessly coming up with new and innovative ideas for her to receive her permanent residence. We never doubted that with your knowledge and persistence, we would receive it. We are beyond ecstatic to finally have it and look forward to the benefits, such as traveling, that come with it.",
+    author: "Hamid F.",
+    case: "Permanent Residence - Los Angeles",
+  },
+  {
+    text: "I and my wife wanted to sincerely thank you for the work that you guys put in helping us through those hard times. Thank you for understanding and the great representation on this case. I know you guys see a lot of cases but we felt like you guys truly put your hearts into this case and we do appreciate that and will be forever grateful for all you've done. We will always speak very highly about Law Offices of Nazanin Mazgani.",
+    author: "David H.",
+    case: "Immigration Case - Beverly Hills, CA",
   },
 ];
 

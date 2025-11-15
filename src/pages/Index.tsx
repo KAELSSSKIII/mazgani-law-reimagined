@@ -45,6 +45,62 @@ const Index = () => {
       <Layout>
         <Hero />
         <ImageShowcase />
+        
+        {/* Welcome Section */}
+        <section className="py-16 md:py-24 bg-muted/50">
+          <div className="container mx-auto px-4">
+            <div className="mx-auto max-w-4xl">
+              <h2 className="mb-8 text-center text-3xl font-bold text-primary md:text-4xl">
+                Welcome to Law Offices of Nazanin Mazgani
+              </h2>
+              
+              <div className="space-y-6 text-muted-foreground leading-relaxed">
+                <p>
+                  The Law Offices of Nazanin Mazgani is a full-service law firm in Los Angeles, California. Our law firm specializes in an array of immigration services and civil matters. We realize the immigration law can be very complex and confusing. That's why we have invested a lot of time and resources to fully understand the latest immigration laws so that we can serve you as best as possible.
+                </p>
+                
+                <p>
+                  Our law firm focuses on U.S. immigration law, Social Security Disability, Personal Injury, and other Civil cases. Our attorney has been helping hundreds of immigrants through this complicated system. Whether you are considering to come to the United States temporarily, wish to obtain permanent residency, or even obtain citizenship, we can help you.
+                </p>
+                
+                <div className="my-8">
+                  <p className="mb-4 font-semibold text-foreground">
+                    Since we specialize in immigration-related cases, we can offer:
+                  </p>
+                  <ul className="space-y-2 ml-6">
+                    <li className="flex items-start">
+                      <span className="mr-2 text-accent font-bold">•</span>
+                      <span>Low-Cost Initial Consultations</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-2 text-accent font-bold">•</span>
+                      <span>Very Affordable Fees</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="mr-2 text-accent font-bold">•</span>
+                      <span>Payment Plans For Most Cases</span>
+                    </li>
+                  </ul>
+                </div>
+                
+                <p>
+                  This website is designed to help you understand some of the services we offer, but nothing can replace sitting down with an attorney and discussing all of your options. Our consultations are only $150 and if there is something that can be done, you will leave with a list of all the things we will need to help you, including a breakdown on all associated costs and the estimated time it will take. We will make this process easy for you.
+                </p>
+                
+                <p className="font-semibold text-foreground">
+                  Please give us a call to set up an initial consultation. We want to help you Achieve the American Dream.
+                </p>
+                
+                <div className="mt-8 p-6 bg-accent/10 border-l-4 border-accent rounded-r-lg">
+                  <p className="font-semibold text-foreground">
+                    One hour in-person consultations are $150. This fee is waived if a retainer agreement for work is signed.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        
         <PracticeAreas />
         
         {/* Testimonials Section */}

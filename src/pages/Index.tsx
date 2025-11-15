@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet";
 import Layout from "@/components/Layout";
 import Hero from "@/components/Hero";
+import ImageShowcase from "@/components/ImageShowcase";
 import PracticeAreas from "@/components/PracticeAreas";
 import ContactCTA from "@/components/ContactCTA";
 import { Card, CardContent } from "@/components/ui/card";
@@ -37,6 +38,7 @@ const Index = () => {
       
       <Layout>
         <Hero />
+        <ImageShowcase />
         <PracticeAreas />
         
         {/* Testimonials Section */}

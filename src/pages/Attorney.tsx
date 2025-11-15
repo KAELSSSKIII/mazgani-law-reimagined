@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet";
 import Layout from "@/components/Layout";
 import ContactCTA from "@/components/ContactCTA";
 import { Card, CardContent } from "@/components/ui/card";
-import heroImage from "@/assets/hero-attorney.jpg";
+import profileImage from "@/assets/nazanin-profile.jpg";
 
 const Attorney = () => {
   return (
@@ -36,54 +36,34 @@ const Attorney = () => {
                 <div className="space-y-8 lg:col-span-2">
                   <div>
                     <img
-                      src={heroImage}
+                      src={profileImage}
                       alt="Attorney Nazanin Mazgani"
                       className="mb-8 w-full rounded-lg shadow-lg md:float-left md:mr-8 md:w-1/2"
                     />
                     
                     <h2 className="mb-4 text-2xl font-bold text-primary">
-                      Experience You Can Trust
+                      About Our Practice
                     </h2>
                     
                     <div className="space-y-4 text-muted-foreground leading-relaxed">
                       <p>
-                        Nazanin Mazgani is a dedicated attorney with years of experience providing compassionate and effective legal representation to individuals and families throughout Los Angeles. Her practice focuses on three core areas: immigration law, Social Security disability claims, and personal injury cases.
-                      </p>
-                      
-                      <p>
-                        In immigration law, Nazanin has helped countless clients navigate the complex U.S. immigration system. Whether assisting families with visa applications, guiding individuals through the naturalization process, or representing asylum seekers, she provides personalized attention to each case. Her expertise spans family-based immigration, employment visas, green card applications, citizenship, provisional waivers, and Temporary Protected Status.
-                      </p>
-                      
-                      <p>
-                        Understanding that immigration matters are often life-changing, Nazanin approaches each case with empathy and determination. She takes the time to understand her clients' unique circumstances and works tirelessly to achieve the best possible outcomes.
+                        Law Offices of Nazanin Mazgani specializes in an array of immigration services and civil matters to a diverse clientele. All sorts of immigration matters from visas, to permanent resident cards (green cards), and naturalization (United States citizenship) are handled by our law firm. Nazanin Mazgani works as lead counsel on all these cases and works one-on-one with her clients to provide the best possible outcome. Open and honest communication is always encouraged so that any possible impediments to a successful outcome of each case can be foreseen and resolved ahead of time.
                       </p>
                       
                       <h3 className="mt-6 text-xl font-semibold text-primary">
-                        Social Security Disability & SSI
+                        Consultation Information
                       </h3>
                       
                       <p>
-                        For clients facing disability challenges, Nazanin provides expert representation in Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI) claims. She understands the frustration that comes with claim denials and has successfully helped many clients through the appeals process.
+                        We have competitive pricing, so contact us today for a consultation. We offer free consultations for disability cases and the consultation fee for any other matters is $95 (please note that this fee will be applied to the total cost of your case should you decide to retain us the day of your consultation).
                       </p>
                       
                       <h3 className="mt-6 text-xl font-semibold text-primary">
-                        Personal Injury Representation
+                        Civil Matters
                       </h3>
                       
                       <p>
-                        In personal injury cases, particularly those involving car accidents, Nazanin fights for the rights of injured victims. She works diligently to ensure her clients receive fair compensation for their injuries, medical expenses, lost wages, and pain and suffering.
-                      </p>
-                      
-                      <h3 className="mt-6 text-xl font-semibold text-primary">
-                        Professional Approach
-                      </h3>
-                      
-                      <p>
-                        Nazanin's approach to legal practice is built on three pillars: personalized attention, clear communication, and proven results. She believes that every client deserves to understand their legal options and to feel supported throughout the legal process.
-                      </p>
-                      
-                      <p>
-                        Licensed to practice in California, Nazanin maintains the highest standards of professional ethics and continues to stay current with changes in immigration law, disability regulations, and personal injury practice.
+                        The Law Offices of Nazanin Mazgani handles an array of civil matters. If you have any questions or concerns about a pending or potential case, please give us a call and speak directly to our lead attorney, Nazanin Mazgani.
                       </p>
                     </div>
                   </div>

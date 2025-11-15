@@ -47,8 +47,8 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        "legal-navy": "hsl(var(--legal-navy))",
-        "legal-teal": "hsl(var(--legal-teal))",
+        "legal-blue": "hsl(var(--legal-blue))",
+        "legal-red": "hsl(var(--legal-red))",
         "warm-gray": "hsl(var(--warm-gray))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",

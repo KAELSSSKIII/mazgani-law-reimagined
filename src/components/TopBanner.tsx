@@ -1,5 +1,6 @@
 import { Phone, MapPin, Globe } from "lucide-react";
 import { useEffect } from "react";
+import bannerBg from "@/assets/banner-bg.jpg";
 
 declare global {
   interface Window {
@@ -49,8 +50,12 @@ const TopBanner = () => {
   }, []);
 
   return (
-    <div className="w-full bg-[#f7f7f7] border-b border-border relative">
-      <div className="container mx-auto px-4">
+    <div 
+      className="w-full border-b border-border relative bg-cover bg-center"
+      style={{ backgroundImage: `url(${bannerBg})` }}
+    >
+      <div className="absolute inset-0 bg-background/80 backdrop-blur-sm"></div>
+      <div className="container mx-auto px-4 relative z-10">
         <div className="flex h-[38px] items-center justify-between text-xs">
           {/* Left: Google Translate Widget */}
           <div className="flex items-center gap-2 min-w-[140px] relative">

@@ -2,6 +2,12 @@ import { Helmet } from "react-helmet";
 import Layout from "@/components/Layout";
 import ContactCTA from "@/components/ContactCTA";
 import { Card, CardContent } from "@/components/ui/card";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import immigrationHero from "@/assets/immigration-hero.jpg";
 
 const immigrationServices = [
@@ -116,25 +122,31 @@ const Immigration = () => {
                 </p>
               </div>
 
-              {/* Services Grid */}
-              <div className="mb-16 space-y-8">
-                {immigrationServices.map((service, index) => (
-                  <Card key={index} className="border-accent/20 transition-all hover:shadow-lg">
-                    <CardContent className="p-8">
-                      <h3 className="mb-4 text-2xl font-bold text-primary">
+              {/* Services Accordion */}
+              <div className="mb-16">
+                <Accordion type="single" collapsible className="space-y-4">
+                  {immigrationServices.map((service, index) => (
+                    <AccordionItem
+                      key={index}
+                      value={`service-${index}`}
+                      className="rounded-lg border border-accent/20 bg-card px-6"
+                    >
+                      <AccordionTrigger className="text-left font-bold text-primary hover:text-accent hover:no-underline text-xl">
                         {service.title}
-                      </h3>
-                      <p className="mb-4 text-base text-muted-foreground leading-relaxed">
-                        {service.description}
-                      </p>
-                      {service.details && (
-                        <div className="mt-4 text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
-                          {service.details}
-                        </div>
-                      )}
-                    </CardContent>
-                  </Card>
-                ))}
+                      </AccordionTrigger>
+                      <AccordionContent className="pt-4">
+                        <p className="mb-4 text-base text-muted-foreground leading-relaxed">
+                          {service.description}
+                        </p>
+                        {service.details && (
+                          <div className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
+                            {service.details}
+                          </div>
+                        )}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
               </div>
 
               {/* Why Choose Us */}

@@ -1,6 +1,5 @@
 import { Helmet } from "react-helmet";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Layout from "@/components/Layout";
 import ContactCTA from "@/components/ContactCTA";
 import { Card, CardContent } from "@/components/ui/card";
 import heroImage from "@/assets/hero-attorney.jpg";
@@ -16,9 +15,7 @@ const Attorney = () => {
         />
       </Helmet>
 
-      <div className="flex min-h-screen flex-col">
-        <Header />
-        <main className="flex-1">
+      <Layout>
           {/* Hero Section */}
           <section className="bg-gradient-to-br from-primary/5 to-accent/5 py-12">
             <div className="container mx-auto px-4">
@@ -193,10 +190,8 @@ const Attorney = () => {
             </div>
           </section>
 
-          <ContactCTA />
-        </main>
-        <Footer />
-      </div>
+        <ContactCTA />
+      </Layout>
     </>
   );
 };

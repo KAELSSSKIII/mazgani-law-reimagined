@@ -119,6 +119,8 @@ a {
   display: inline-flex;
   align-items: center;
   line-height: 1;
+  position: relative;
+  z-index: 50;
 }
 
 .translate-widget .goog-te-gadget {
@@ -137,6 +139,7 @@ a {
   display: inline-flex !important;
   align-items: center !important;
   vertical-align: middle !important;
+  cursor: pointer !important;
 }
 
 .translate-widget .goog-te-gadget-simple .goog-te-menu-value {
@@ -160,6 +163,36 @@ a {
 
 .translate-widget .goog-te-gadget-icon {
   display: none !important;
+}
+
+/* Style the dropdown menu */
+.goog-te-menu-frame {
+  max-height: 400px !important;
+  overflow-y: auto !important;
+  border: 1px solid hsl(var(--border)) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1) !important;
+}
+
+.goog-te-menu2 {
+  background-color: hsl(var(--background)) !important;
+  border: none !important;
+}
+
+.goog-te-menu2-item div,
+.goog-te-menu2-item:link div,
+.goog-te-menu2-item:visited div,
+.goog-te-menu2-item:active div {
+  color: hsl(var(--foreground)) !important;
+  font-family: inherit !important;
+  font-size: 12px !important;
+  padding: 6px 12px !important;
+}
+
+.goog-te-menu2-item-selected div,
+.goog-te-menu2-item:hover div {
+  background-color: hsl(var(--accent)) !important;
+  color: hsl(var(--accent-foreground)) !important;
 }
 
 /* Hide Google Translate top banner */

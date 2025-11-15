@@ -1,6 +1,53 @@
 import { Phone, MapPin, Globe } from "lucide-react";
+import { useEffect } from "react";
+
+declare global {
+  interface Window {
+    google?: {
+      translate: {
+        TranslateElement: {
+          new (config: {
+            pageLanguage: string;
+            includedLanguages: string;
+            layout: number;
+            autoDisplay: boolean;
+          }, elementId: string): void;
+          InlineLayout: {
+            SIMPLE: number;
+          };
+        };
+      };
+    };
+    googleTranslateElementInit?: () => void;
+  }
+}
 
 const TopBanner = () => {
+  useEffect(() => {
+    // Initialize Google Translate after component mounts
+    const initGoogleTranslate = () => {
+      if (window.google && window.google.translate) {
+        new window.google.translate.TranslateElement(
+          {
+            pageLanguage: 'en',
+            includedLanguages: 'en,es,zh-CN,ko,vi,tl,ar,fa,am,ru,fr',
+            layout: window.google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false
+          },
+          'google_translate_element'
+        );
+      }
+    };
+
+    // Check if script is already loaded
+    if (window.google && window.google.translate) {
+      initGoogleTranslate();
+    } else {
+      // Wait for script to load
+      window.googleTranslateElementInit = initGoogleTranslate;
+    }
+  }, []);
+
   return (
     <div className="w-full bg-[#f7f7f7] border-b border-border">
       <div className="container mx-auto px-4">

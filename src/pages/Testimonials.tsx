@@ -6,58 +6,28 @@ import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Maria L.",
-    case: "Citizenship Application",
+    name: "Mike H.",
+    case: "Deferred Action - Tarzana, CA",
     rating: 5,
-    text: "Nazanin Mazgani helped me navigate the complex immigration process with professionalism and care. She answered all my questions and kept me informed every step of the way. I'm now a proud U.S. citizen thanks to her expertise and dedication. I highly recommend her services to anyone seeking immigration help.",
+    text: "Thank you so much for all your help on my deferred action application. You came through with everything you said you would, and you were wonderful throughout the whole process.",
   },
   {
-    name: "James T.",
-    case: "Personal Injury - Car Accident",
+    name: "Linda J.",
+    case: "Waiver Package - Los Angeles, CA",
     rating: 5,
-    text: "After my car accident, I was overwhelmed dealing with insurance companies and medical bills. Nazanin and her team fought for me and secured the compensation I deserved. They were always available to answer my questions and truly cared about my recovery. I couldn't have asked for better representation.",
+    text: "We cannot find the words to express the happiness and excitement that we felt when our waiver package was approved. We are extremely grateful and blessed that we came across your firm. It was a pleasure working with you and your staff. Our stress has gone and now we are enjoying life to its fullest once more.",
   },
   {
-    name: "Robert K.",
-    case: "Social Security Disability",
+    name: "Hamid F.",
+    case: "Permanent Residence - Los Angeles",
     rating: 5,
-    text: "I had been denied Social Security Disability twice and was losing hope. Nazanin took my case to appeal and won. Her knowledge of the system and attention to detail made all the difference. She never gave up on my case, and I'm forever grateful for her help during such a difficult time.",
+    text: "I would like to express my sincerest thank you to you and your staff for all the time and patience you spent on my wife's case. While it was a long journey and a complicated case, you worked tirelessly coming up with new and innovative ideas for her to receive her permanent residence. We never doubted that with your knowledge and persistence, we would receive it. We are beyond ecstatic to finally have it and look forward to the benefits, such as traveling, that come with it. While I have already recommended your services to others, I will continue to do so and look forward to working with you should the occasion arise. Thank you again for all your hard work.",
   },
   {
-    name: "Sofia R.",
-    case: "Family Immigration - Green Card",
+    name: "David H.",
+    case: "Immigration Case - Beverly Hills, CA",
     rating: 5,
-    text: "Nazanin helped reunite our family by securing my mother's green card. The process seemed impossible, but she guided us through every requirement and document. Her patience and understanding made a stressful situation manageable. We're so thankful to have our family together in the U.S.",
-  },
-  {
-    name: "David M.",
-    case: "Work Visa",
-    rating: 5,
-    text: "I needed a work visa to accept my dream job, and Nazanin made it happen. She was efficient, knowledgeable, and made a complex process seem simple. Her clear communication and prompt responses gave me peace of mind throughout the entire process. Highly recommended!",
-  },
-  {
-    name: "Linda W.",
-    case: "SSI Benefits",
-    rating: 5,
-    text: "Navigating the SSI application was overwhelming until I found Nazanin. She explained everything clearly and helped me gather the necessary medical documentation. Thanks to her representation, my claim was approved on the first try. She truly cares about her clients and their well-being.",
-  },
-  {
-    name: "Ahmed K.",
-    case: "Asylum Application",
-    rating: 5,
-    text: "Nazanin handled my asylum case with compassion and professionalism. She understood how important this was for my safety and worked tirelessly to present a strong case. Her expertise in immigration law and her caring approach made an incredibly stressful time more bearable. I'm grateful beyond words.",
-  },
-  {
-    name: "Jennifer S.",
-    case: "Personal Injury - Truck Accident",
-    rating: 5,
-    text: "After being hit by a truck, I suffered serious injuries and faced mounting bills. Nazanin took on my case and dealt with the insurance company so I could focus on healing. She secured a settlement that covered all my expenses and more. Her dedication to her clients is exceptional.",
-  },
-  {
-    name: "Carlos M.",
-    case: "Provisional Waiver",
-    rating: 5,
-    text: "I needed a provisional waiver to avoid separation from my family, and Nazanin made it possible. Her knowledge of the waiver process and attention to detail ensured everything was done correctly. She kept us informed throughout and achieved the outcome we hoped for. Thank you!",
+    text: "I and my wife wanted to sincerely thank you for the work that you guys put in helping us through those hard times. Thank you for understanding and the great representation on this case. I know you guys see a lot of cases but we felt like you guys truly put your hearts into this case and we do appreciate that and will be forever grateful for all you've done. We will always speak very highly about Law Offices of Nazanin Mazgani. Thank you for being more than a business, felt like you were a friend as well.",
   },
 ];
 

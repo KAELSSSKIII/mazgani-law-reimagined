@@ -96,31 +96,22 @@ const FAQ = () => {
                   Below are answers to some of the most common questions we receive. If you don't find your answer here, please don't hesitate to contact us for a free consultation.
                 </p>
 
-                <div className="space-y-12">
-                  {faqData.map((category, index) => (
-                    <div key={index}>
-                      <h2 className="mb-6 text-2xl font-bold text-primary">
-                        {category.category}
-                      </h2>
-                      <Accordion type="single" collapsible className="space-y-4">
-                        {category.questions.map((item, qIndex) => (
-                          <AccordionItem
-                            key={qIndex}
-                            value={`${index}-${qIndex}`}
-                            className="rounded-lg border border-border bg-card px-6"
-                          >
-                            <AccordionTrigger className="text-left font-semibold text-foreground hover:text-accent hover:no-underline">
-                              {item.q}
-                            </AccordionTrigger>
-                            <AccordionContent className="text-muted-foreground leading-relaxed">
-                              {item.a}
-                            </AccordionContent>
-                          </AccordionItem>
-                        ))}
-                      </Accordion>
-                    </div>
+                <Accordion type="single" collapsible className="space-y-4">
+                  {faqData[0].questions.map((item, qIndex) => (
+                    <AccordionItem
+                      key={qIndex}
+                      value={`${qIndex}`}
+                      className="rounded-lg border border-border bg-card px-6"
+                    >
+                      <AccordionTrigger className="text-left font-semibold text-foreground hover:text-accent hover:no-underline">
+                        {item.q}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground leading-relaxed">
+                        {item.a}
+                      </AccordionContent>
+                    </AccordionItem>
                   ))}
-                </div>
+                </Accordion>
 
                 <div className="mt-12 rounded-lg bg-gradient-to-br from-primary/5 to-accent/5 p-8 text-center">
                   <h3 className="mb-4 text-2xl font-bold text-primary">

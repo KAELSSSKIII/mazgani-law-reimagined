@@ -108,4 +108,9 @@ All colors MUST be HSL.
   body {
     @apply bg-background text-foreground;
   }
+
+  /* Premium hover effects for links */
+  a {
+    @apply transition-colors duration-200;
+  }
 }

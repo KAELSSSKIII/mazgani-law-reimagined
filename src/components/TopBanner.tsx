@@ -1,68 +1,40 @@
-import { Phone } from "lucide-react";
-import logo from "@/assets/logo.png";
+import { Phone, MapPin, Globe } from "lucide-react";
 
 const TopBanner = () => {
   return (
-    <div className="top-banner w-full bg-gradient-to-r from-blue-50 via-blue-100 to-blue-50 border-b-2 border-primary py-3 px-4">
-      {/* Desktop Layout */}
-      <div className="container mx-auto hidden md:flex items-center justify-between">
-        {/* Left: Logo and Firm Name */}
-        <div className="flex items-center">
-          <img 
-            src={logo} 
-            alt="Law Offices of Nazanin Mazgani" 
-            className="h-16 w-auto"
-          />
-        </div>
-
-        {/* Right: Google Translate + Contact Info */}
-        <div className="flex flex-col items-end gap-1">
-          {/* Google Translate Widget Placeholder */}
-          <div className="bg-white border border-border rounded px-3 py-1 text-xs flex items-center gap-2 mb-1">
-            <span className="text-muted-foreground">🌐 PUMILI NG WIKA</span>
-            <span className="text-muted-foreground">▼</span>
+    <div className="w-full bg-[#f7f7f7] border-b border-border">
+      <div className="container mx-auto px-4">
+        <div className="flex h-[38px] items-center justify-between text-xs">
+          {/* Left: Language Selector */}
+          <div className="flex items-center gap-2">
+            <Globe className="h-3.5 w-3.5 text-muted-foreground" />
+            <button className="text-muted-foreground hover:text-foreground transition-colors">
+              Language: English
+            </button>
           </div>
-          
-          {/* Call Us Now */}
-          <div className="text-right">
-            <div className="text-sm font-semibold text-foreground">CALL US NOW!</div>
-            <a 
-              href="tel:+13108920820" 
-              className="text-2xl font-bold text-accent hover:underline inline-flex items-center gap-1"
+
+          {/* Right: Contact Info & CTA */}
+          <div className="flex items-center gap-4">
+            <a
+              href="tel:+13108920820"
+              className="hidden sm:flex items-center gap-1.5 text-foreground hover:text-primary transition-colors font-medium"
             >
-              <Phone className="h-5 w-5" />
-              (310) 892-0820
+              <Phone className="h-3.5 w-3.5" />
+              <span>(310) 892-0820</span>
             </a>
-            <div className="text-xs text-muted-foreground">
-              11400 W. Olympic Boulevard, Suite 200<br />
-              Los Angeles, California 90064
+            
+            <div className="hidden md:flex items-center gap-1.5 text-muted-foreground">
+              <MapPin className="h-3.5 w-3.5" />
+              <span>11400 W. Olympic Blvd, Suite 200, Los Angeles, CA 90064</span>
             </div>
-          </div>
-        </div>
-      </div>
 
-      {/* Mobile Layout */}
-      <div className="container mx-auto md:hidden flex flex-col items-center gap-2 text-center">
-        <div className="mb-2">
-          <img 
-            src={logo} 
-            alt="Law Offices of Nazanin Mazgani" 
-            className="h-12 w-auto"
-          />
-        </div>
-        <div className="bg-white border border-border rounded px-3 py-1 text-xs">
-          <span className="text-muted-foreground">🌐 Select Language ▼</span>
-        </div>
-        <div className="text-sm font-semibold text-foreground">CALL US NOW!</div>
-        <a 
-          href="tel:+13108920820" 
-          className="text-xl font-bold text-accent hover:underline inline-flex items-center gap-1"
-        >
-          <Phone className="h-4 w-4" />
-          (310) 892-0820
-        </a>
-        <div className="text-xs text-muted-foreground">
-          11400 W. Olympic Blvd, Suite 200<br />Los Angeles, CA 90064
+            <a
+              href="/contact"
+              className="hidden lg:inline-flex items-center px-3 py-1 bg-accent text-accent-foreground rounded text-xs font-medium hover:bg-accent/90 transition-colors"
+            >
+              Schedule Consultation
+            </a>
+          </div>
         </div>
       </div>
     </div>

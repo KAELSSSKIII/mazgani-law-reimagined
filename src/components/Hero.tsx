@@ -1,13 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Phone } from "lucide-react";
-import heroImage from "@/assets/hero-attorney.jpg";
+import heroBg from "@/assets/hero-bg.jpg";
 
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 to-accent/5">
-      <div className="container mx-auto px-4 py-16 md:py-24">
-        <div className="grid items-center gap-8 lg:grid-cols-2">
+    <section 
+      className="relative overflow-hidden bg-cover bg-center"
+      style={{ backgroundImage: `url(${heroBg})` }}
+    >
+      <div className="absolute inset-0 bg-background/85"></div>
+      <div className="container mx-auto px-4 py-16 md:py-24 relative z-10">
+        <div className="max-w-3xl">
           {/* Content */}
           <div className="space-y-6">
             <h1 className="text-4xl font-bold leading-tight text-primary md:text-5xl lg:text-6xl">
@@ -49,17 +53,6 @@ const Hero = () => {
                 <span className="mr-2 h-2 w-2 rounded-full bg-accent"></span>
                 Proven Results
               </div>
-            </div>
-          </div>
-
-          {/* Image */}
-          <div className="relative">
-            <div className="relative overflow-hidden rounded-lg shadow-2xl">
-              <img
-                src={heroImage}
-                alt="Nazanin Mazgani - Los Angeles Immigration Attorney"
-                className="h-full w-full object-cover"
-              />
             </div>
           </div>
         </div>

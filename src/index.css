@@ -116,13 +116,16 @@ a {
 
 /* Google Translate Widget Styling */
 .translate-widget {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
 }
 
 .translate-widget .goog-te-gadget {
   font-family: inherit !important;
   font-size: 12px !important;
   color: hsl(var(--muted-foreground)) !important;
+  line-height: 1 !important;
 }
 
 .translate-widget .goog-te-gadget-simple {
@@ -130,10 +133,15 @@ a {
   border: none !important;
   padding: 0 !important;
   font-size: 12px !important;
+  line-height: 1 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  vertical-align: middle !important;
 }
 
 .translate-widget .goog-te-gadget-simple .goog-te-menu-value {
   color: hsl(var(--muted-foreground)) !important;
+  vertical-align: middle !important;
 }
 
 .translate-widget .goog-te-gadget-simple .goog-te-menu-value:hover {
@@ -143,6 +151,11 @@ a {
 .translate-widget .goog-te-gadget-simple .goog-te-menu-value span {
   color: inherit !important;
   border: none !important;
+  vertical-align: middle !important;
+}
+
+.translate-widget .goog-te-gadget-simple .goog-te-menu-value span:first-child {
+  border-left: none !important;
 }
 
 .translate-widget .goog-te-gadget-icon {

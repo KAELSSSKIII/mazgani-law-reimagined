@@ -53,9 +53,9 @@ const TopBanner = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-[38px] items-center justify-between text-xs">
           {/* Left: Google Translate Widget */}
-          <div className="flex items-center gap-2">
-            <Globe className="h-3.5 w-3.5 text-muted-foreground" />
-            <div id="google_translate_element" className="translate-widget"></div>
+          <div className="flex items-center gap-2 min-w-[140px]">
+            <Globe className="h-3.5 w-3.5 text-muted-foreground flex-shrink-0" />
+            <div id="google_translate_element" className="translate-widget flex items-center"></div>
           </div>
 
           {/* Right: Contact Info & CTA */}

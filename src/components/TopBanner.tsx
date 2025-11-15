@@ -1,4 +1,5 @@
 import { Phone } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const TopBanner = () => {
   return (
@@ -6,12 +7,12 @@ const TopBanner = () => {
       {/* Desktop Layout */}
       <div className="container mx-auto hidden md:flex items-center justify-between">
         {/* Left: Logo and Firm Name */}
-        <div className="flex items-center gap-3">
-          <div className="text-primary text-3xl font-bold">⚖️</div>
-          <div>
-            <div className="text-sm font-medium text-foreground">Law Offices of</div>
-            <div className="text-xl font-bold text-primary">Nazanin Mazgani</div>
-          </div>
+        <div className="flex items-center">
+          <img 
+            src={logo} 
+            alt="Law Offices of Nazanin Mazgani" 
+            className="h-16 w-auto"
+          />
         </div>
 
         {/* Right: Google Translate + Contact Info */}
@@ -42,12 +43,12 @@ const TopBanner = () => {
 
       {/* Mobile Layout */}
       <div className="container mx-auto md:hidden flex flex-col items-center gap-2 text-center">
-        <div className="flex items-center gap-2 mb-2">
-          <div className="text-primary text-2xl font-bold">⚖️</div>
-          <div>
-            <div className="text-xs font-medium text-foreground">Law Offices of</div>
-            <div className="text-base font-bold text-primary">Nazanin Mazgani</div>
-          </div>
+        <div className="mb-2">
+          <img 
+            src={logo} 
+            alt="Law Offices of Nazanin Mazgani" 
+            className="h-12 w-auto"
+          />
         </div>
         <div className="bg-white border border-border rounded px-3 py-1 text-xs">
           <span className="text-muted-foreground">🌐 Select Language ▼</span>

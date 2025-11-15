@@ -1,5 +1,15 @@
 import { Link } from "react-router-dom";
+import { useEffect } from "react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+  type CarouselApi,
+} from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
 import heroAttorney from "@/assets/hero-attorney.jpg";
 import immigrationHero from "@/assets/immigration-hero.jpg";
 import disabilityInjury from "@/assets/disability-injury.jpg";
@@ -26,52 +36,69 @@ const showcaseItems = [
 ];
 
 const ImageShowcase = () => {
+  const { ref, isVisible } = useScrollAnimation();
+
   return (
     <section className="py-16 md:py-20 bg-background">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
-          {showcaseItems.map((item, index) => (
-            <ShowcaseItem key={index} item={item} index={index} />
-          ))}
+        <div
+          ref={ref}
+          className={`transform transition-all duration-700 ease-out ${
+            isVisible
+              ? "opacity-100 translate-y-0"
+              : "opacity-0 translate-y-8"
+          }`}
+        >
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            plugins={[
+              Autoplay({
+                delay: 4000,
+                stopOnInteraction: true,
+              }),
+            ]}
+            className="w-full"
+          >
+            <CarouselContent className="-ml-2 md:-ml-4">
+              {showcaseItems.map((item, index) => (
+                <CarouselItem key={index} className="pl-2 md:pl-4 md:basis-1/2 lg:basis-1/3">
+                  <ShowcaseItem item={item} />
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious className="hidden md:flex -left-12 bg-primary text-primary-foreground hover:bg-primary/90" />
+            <CarouselNext className="hidden md:flex -right-12 bg-primary text-primary-foreground hover:bg-primary/90" />
+          </Carousel>
         </div>
       </div>
     </section>
   );
 };
 
-const ShowcaseItem = ({ item, index }: { item: typeof showcaseItems[0]; index: number }) => {
-  const { ref, isVisible } = useScrollAnimation();
-
+const ShowcaseItem = ({ item }: { item: typeof showcaseItems[0] }) => {
   return (
-    <div
-      ref={ref}
-      className={`transform transition-all duration-700 ease-out ${
-        isVisible
-          ? "opacity-100 translate-y-0"
-          : "opacity-0 translate-y-8"
-      }`}
-      style={{ transitionDelay: `${index * 150}ms` }}
+    <Link
+      to={item.link}
+      className="block group overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-all duration-300 h-full"
     >
-      <Link
-        to={item.link}
-        className="block group overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-all duration-300"
-      >
-        <div className="relative overflow-hidden aspect-[4/3]">
-          <img
-            src={item.image}
-            alt={item.alt}
-            className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500 ease-out"
-            loading="lazy"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-        </div>
-        <div className="bg-card p-6 border-t-4 border-accent">
-          <h3 className="text-lg font-semibold text-foreground group-hover:text-accent transition-colors duration-300">
-            {item.caption}
-          </h3>
-        </div>
-      </Link>
-    </div>
+      <div className="relative overflow-hidden aspect-[4/3]">
+        <img
+          src={item.image}
+          alt={item.alt}
+          className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500 ease-out"
+          loading="lazy"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+      </div>
+      <div className="bg-card p-6 border-t-4 border-accent">
+        <h3 className="text-lg font-semibold text-foreground group-hover:text-accent transition-colors duration-300">
+          {item.caption}
+        </h3>
+      </div>
+    </Link>
   );
 };
 

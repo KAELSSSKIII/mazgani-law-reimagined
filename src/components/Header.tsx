@@ -27,7 +27,7 @@ const Header = () => {
             <img 
               src={logo} 
               alt="Law Offices of Nazanin Mazgani" 
-              className="h-12 w-auto md:h-14 transition-all"
+              className="h-16 w-auto md:h-20 transition-all"
             />
           </Link>
 

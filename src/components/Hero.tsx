@@ -6,10 +6,10 @@ import heroBg from "@/assets/hero-bg.jpg";
 const Hero = () => {
   return (
     <section 
-      className="relative overflow-hidden bg-cover bg-center"
+      className="relative overflow-hidden bg-cover bg-center min-h-screen flex items-center"
       style={{ backgroundImage: `url(${heroBg})` }}
     >
-      <div className="container mx-auto px-4 py-16 md:py-24 relative z-10">
+      <div className="container mx-auto px-4 py-16 md:py-24 relative z-10 w-full">
         <div className="max-w-3xl">
           {/* Content */}
           <div className="space-y-6">

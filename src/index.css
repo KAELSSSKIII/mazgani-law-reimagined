@@ -110,7 +110,51 @@ All colors MUST be HSL.
   }
 
   /* Premium hover effects for links */
-  a {
-    @apply transition-colors duration-200;
-  }
+a {
+  @apply transition-colors duration-200;
+}
+
+/* Google Translate Widget Styling */
+.translate-widget {
+  display: inline-block;
+}
+
+.translate-widget .goog-te-gadget {
+  font-family: inherit !important;
+  font-size: 12px !important;
+  color: hsl(var(--muted-foreground)) !important;
+}
+
+.translate-widget .goog-te-gadget-simple {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  font-size: 12px !important;
+}
+
+.translate-widget .goog-te-gadget-simple .goog-te-menu-value {
+  color: hsl(var(--muted-foreground)) !important;
+}
+
+.translate-widget .goog-te-gadget-simple .goog-te-menu-value:hover {
+  color: hsl(var(--foreground)) !important;
+}
+
+.translate-widget .goog-te-gadget-simple .goog-te-menu-value span {
+  color: inherit !important;
+  border: none !important;
+}
+
+.translate-widget .goog-te-gadget-icon {
+  display: none !important;
+}
+
+/* Hide Google Translate top banner */
+.skiptranslate iframe {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
 }

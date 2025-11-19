@@ -27,7 +27,12 @@ const TopBanner = () => {
   useEffect(() => {
     // Initialize Google Translate after component mounts
     const initGoogleTranslate = () => {
-      if (window.google && window.google.translate) {
+      if (
+        window.google && 
+        window.google.translate && 
+        window.google.translate.TranslateElement &&
+        window.google.translate.TranslateElement.InlineLayout
+      ) {
         new window.google.translate.TranslateElement(
           {
             pageLanguage: 'en',
@@ -41,7 +46,11 @@ const TopBanner = () => {
     };
 
     // Check if script is already loaded
-    if (window.google && window.google.translate) {
+    if (
+      window.google && 
+      window.google.translate &&
+      window.google.translate.TranslateElement
+    ) {
       initGoogleTranslate();
     } else {
       // Wait for script to load
